@@ -1,0 +1,46 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 3.4vw + 0.75rem, 4rem); --text-display: clamp(2.75rem, 4.4vw + 1rem, 5.5rem);
+  --text-section: clamp(2.125rem, 2.4vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.75rem); --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+  --text-figure: clamp(5rem, 11vw, 10rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1360px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Paper: a warm cream, so the page is not bare white; cards sit a step lighter. */
+  --color-paper: oklch(96.3% 0.013 86); --color-paper-2: oklch(93.4% 0.018 84); --color-paper-3: oklch(90.2% 0.022 82);
+  --color-card: oklch(99.1% 0.005 86);
+  --color-ink: oklch(22% 0.052 264); --color-ink-2: oklch(35% 0.045 264); --color-muted: oklch(46% 0.032 262);
+  --color-rule: oklch(86.5% 0.02 80);
+  /* Graph-paper lines across the page, and the deeper gold used for text. */
+  --color-line: oklch(30% 0.05 264 / 0.055); --color-line-strong: oklch(30% 0.05 264 / 0.09);
+  --color-gold-text: oklch(50% 0.12 68);
+  --color-field-line: oklch(100% 0.005 255 / 0.05); --color-code-bg: oklch(18% 0.05 266); --color-code-string: oklch(80% 0.11 160);
+  /* The blazer: the committed field colour, and its own inks. */
+  --color-field: oklch(24.5% 0.075 266); --color-field-2: oklch(29.5% 0.078 266);
+  --color-field-ink: oklch(96.4% 0.008 255); --color-field-muted: oklch(80.5% 0.032 258); --color-field-rule: oklch(39% 0.062 266);
+  /* The piping and the jersey: gold, kept to the primary action and the trim. */
+  /* The seal: the enrolment tile, the jersey's gold as a surface. */
+  --color-seal: oklch(81.5% 0.158 80); --color-seal-ink: oklch(23% 0.065 266);
+  --color-accent: oklch(81.5% 0.158 80); --color-accent-2: oklch(86% 0.145 84); --color-accent-ink: oklch(23% 0.065 266);
+  --color-focus: oklch(46% 0.115 72); --color-focus-field: oklch(85% 0.15 84);
+
+  --font-display: "Gambetta", ui-serif, Georgia, serif;
+  --font-body: "Switzer", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+
+  --shadow-tab: 0 1px 2px oklch(20% 0.02 264 / 0.08);
+  --shadow-nav: inset 0 1px 0 oklch(99% 0.005 86 / 0.6), 0 12px 32px -20px oklch(22% 0.05 264 / 0.4);
+  --shadow-nav-raised: inset 0 1px 0 oklch(99% 0.005 86 / 0.6), 0 18px 44px -18px oklch(22% 0.05 264 / 0.45);
+  --shadow-panel: 0 24px 48px -24px oklch(22% 0.05 264 / 0.45);
+  --shadow-lift: 0 28px 50px -30px oklch(22% 0.05 264 / 0.55);
+  --shadow-code: 0 18px 30px -18px oklch(10% 0.02 264 / 0.6);
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --radius-card: 22px; --radius-inner: 14px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --piping: 1.5px;
+  --tracking-display: -0.022em;
+  --nav-height: 60px; --nav-top: 14px; --nav-offset: calc(var(--nav-height) + var(--nav-top) * 2);
+}

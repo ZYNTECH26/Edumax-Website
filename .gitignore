@@ -24,3 +24,6 @@ Thumbs.db
 /.agents
 /.claude
 skills-lock.json
+
+# Hallmark design screenshots and run log
+.hallmark/
